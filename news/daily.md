@@ -1,6 +1,6 @@
 ---
 title: AUTO 更新速递
-date: "2026-11-27"
+date: "2026-12-02"
 authors:
     - name: github-actions[bot]
       link: https://github.com/features/actions
@@ -16,9 +16,17 @@ draft: false
 
 ## 待解决的 Issues
 
-暂无待解决的 Issues
+### [补充 2026 秋机器人学基础跨专业修课体验与笔记](https://github.com/HITSZ-OpenAuto/MECH3060/pull/7)
+
+- **仓库**: MECH3060
+- **创建于**: 2026-12-02 10:27:51
+- **作者**: 3299205366-stack
 
 ## 待合并的 Pull Requests
 
-暂无待合并的 Pull Requests
+### [补充 2026 秋机器人学基础跨专业修课体验与笔记](https://github.com/HITSZ-OpenAuto/MECH3060/pull/7)
+
+- **仓库**: MECH3060
+- **创建于**: 2026-12-02 10:27:51
+- **作者**: 3299205366-stack
 
