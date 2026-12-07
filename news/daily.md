@@ -12,6 +12,20 @@ draft: false
 
 ## 最近更新
 
+- leaflessward 在 [微积分A](https://github.com/HITSZ-OpenAuto/MATH1015A) 中提交了信息：docs: 校对 readme.toml (#35) (11:27)
+
+- leaflessward 在 [复变函数与积分变换](https://github.com/HITSZ-OpenAuto/MATH1005) 中提交了信息：docs: 校对 readme.toml (#43) (11:27)
+
+- leaflessward 在 [代数与几何](https://github.com/HITSZ-OpenAuto/MATH1002) 中提交了信息：docs: 校对 readme.toml (#40) (11:26)
+
+- leaflessward 在 [计算机组成原理](https://github.com/HITSZ-OpenAuto/COMP2008) 中提交了信息：docs: 校对 readme.toml (#16) (11:26)
+
+- leaflessward 在 [微积分B](https://github.com/HITSZ-OpenAuto/MATH1015B) 中提交了信息：docs: 校对 readme.toml (#32) (11:26)
+
+- leaflessward 在 [汇编语言与接口技术](https://github.com/HITSZ-OpenAuto/COMP3053) 中提交了信息：docs: 校对 readme.toml (#15) (11:26)
+
+- leaflessward 在 [概率论与数理统计](https://github.com/HITSZ-OpenAuto/MATH1004) 中提交了信息：docs: 校对 readme.toml (#45) (11:26)
+
 - JoyeWang 在 [机器人学基础](https://github.com/HITSZ-OpenAuto/MECH3060) 中提交了信息：补充 2026 秋机器人学基础作业和复习资料 (#8) (09:48)
 
 - leaflessward 在 [C++语言程序设计](https://github.com/HITSZ-OpenAuto/COMP2014) 中提交了信息：docs: 校对 readme.toml (#27) (23:25)
