@@ -1,6 +1,6 @@
 ---
 title: AUTO 更新速递
-date: "2026-12-06"
+date: "2026-12-07"
 authors:
     - name: github-actions[bot]
       link: https://github.com/features/actions
@@ -11,6 +11,8 @@ draft: false
 ---
 
 ## 最近更新
+
+- JoyeWang 在 [机器人学基础](https://github.com/HITSZ-OpenAuto/MECH3060) 中提交了信息：补充 2026 秋机器人学基础作业和复习资料 (#8) (09:48)
 
 - leaflessward 在 [C++语言程序设计](https://github.com/HITSZ-OpenAuto/COMP2014) 中提交了信息：docs: 校对 readme.toml (#27) (23:25)
 
@@ -60,17 +62,9 @@ draft: false
 
 ## 待解决的 Issues
 
-### [补充 2026 秋机器人学基础作业和复习资料](https://github.com/HITSZ-OpenAuto/MECH3060/pull/8)
-
-- **仓库**: MECH3060
-- **创建于**: 2026-12-04 16:17:12
-- **作者**: JoJoWJ
+暂无待解决的 Issues
 
 ## 待合并的 Pull Requests
 
-### [补充 2026 秋机器人学基础作业和复习资料](https://github.com/HITSZ-OpenAuto/MECH3060/pull/8)
-
-- **仓库**: MECH3060
-- **创建于**: 2026-12-04 16:17:12
-- **作者**: JoJoWJ
+暂无待合并的 Pull Requests
 
