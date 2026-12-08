@@ -1,6 +1,6 @@
 ---
 title: AUTO 更新速递
-date: "2026-12-07"
+date: "2026-12-08"
 authors:
     - name: github-actions[bot]
       link: https://github.com/features/actions
@@ -76,9 +76,89 @@ draft: false
 
 ## 待解决的 Issues
 
-暂无待解决的 Issues
+### [docs: 校对 COMP1011 README](https://github.com/HITSZ-OpenAuto/COMP1011/pull/48)
+
+- **仓库**: COMP1011
+- **创建于**: 2026-12-08 11:19:21
+- **作者**: ll3me
+
+### [docs: 校对 AUTO2006 README](https://github.com/HITSZ-OpenAuto/AUTO2006/pull/31)
+
+- **仓库**: AUTO2006
+- **创建于**: 2026-12-08 11:19:14
+- **作者**: ll3me
+
+### [docs: 校对 EE1009 README](https://github.com/HITSZ-OpenAuto/EE1009/pull/35)
+
+- **仓库**: EE1009
+- **创建于**: 2026-12-08 11:19:08
+- **作者**: ll3me
+
+### [docs: 校对 AUTO1001 README](https://github.com/HITSZ-OpenAuto/AUTO1001/pull/40)
+
+- **仓库**: AUTO1001
+- **创建于**: 2026-12-08 11:19:02
+- **作者**: ll3me
+
+### [docs: 校对 EE1011A README](https://github.com/HITSZ-OpenAuto/EE1011A/pull/30)
+
+- **仓库**: EE1011A
+- **创建于**: 2026-12-08 11:18:55
+- **作者**: ll3me
+
+### [docs: 校对 COMP2052 README](https://github.com/HITSZ-OpenAuto/COMP2052/pull/18)
+
+- **仓库**: COMP2052
+- **创建于**: 2026-12-08 11:18:48
+- **作者**: ll3me
+
+### [docs: 校对 MECH3060 README](https://github.com/HITSZ-OpenAuto/MECH3060/pull/9)
+
+- **仓库**: MECH3060
+- **创建于**: 2026-12-08 11:18:41
+- **作者**: ll3me
 
 ## 待合并的 Pull Requests
 
-暂无待合并的 Pull Requests
+### [docs: 校对 COMP1011 README](https://github.com/HITSZ-OpenAuto/COMP1011/pull/48)
+
+- **仓库**: COMP1011
+- **创建于**: 2026-12-08 11:19:21
+- **作者**: ll3me
+
+### [docs: 校对 AUTO2006 README](https://github.com/HITSZ-OpenAuto/AUTO2006/pull/31)
+
+- **仓库**: AUTO2006
+- **创建于**: 2026-12-08 11:19:14
+- **作者**: ll3me
+
+### [docs: 校对 EE1009 README](https://github.com/HITSZ-OpenAuto/EE1009/pull/35)
+
+- **仓库**: EE1009
+- **创建于**: 2026-12-08 11:19:08
+- **作者**: ll3me
+
+### [docs: 校对 AUTO1001 README](https://github.com/HITSZ-OpenAuto/AUTO1001/pull/40)
+
+- **仓库**: AUTO1001
+- **创建于**: 2026-12-08 11:19:02
+- **作者**: ll3me
+
+### [docs: 校对 EE1011A README](https://github.com/HITSZ-OpenAuto/EE1011A/pull/30)
+
+- **仓库**: EE1011A
+- **创建于**: 2026-12-08 11:18:55
+- **作者**: ll3me
+
+### [docs: 校对 COMP2052 README](https://github.com/HITSZ-OpenAuto/COMP2052/pull/18)
+
+- **仓库**: COMP2052
+- **创建于**: 2026-12-08 11:18:48
+- **作者**: ll3me
+
+### [docs: 校对 MECH3060 README](https://github.com/HITSZ-OpenAuto/MECH3060/pull/9)
+
+- **仓库**: MECH3060
+- **创建于**: 2026-12-08 11:18:41
+- **作者**: ll3me
 
