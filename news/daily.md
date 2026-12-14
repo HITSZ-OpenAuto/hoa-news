@@ -1,6 +1,6 @@
 ---
 title: AUTO 更新速递
-date: "2026-12-11"
+date: "2026-12-14"
 authors:
     - name: github-actions[bot]
       link: https://github.com/features/actions
@@ -12,33 +12,17 @@ draft: false
 
 ## 最近更新
 
-- Huang Zifeng 在 [课程中文名称](https://github.com/HITSZ-OpenAuto/EE1021) 中提交了信息：Initial commit (13:25)
+- Zhixu Liu 在 [模式识别](https://github.com/HITSZ-OpenAuto/AUTO5024) 中提交了信息：添加 2026 年模式识别 Cheatsheet (#27) (20:21)
+
+- Xiaotian Li 在 [系统建模与仿真](https://github.com/HITSZ-OpenAuto/AUTO3004) 中提交了信息：上传2025秋对应缓考试题 (08:21)
+
+- Xiaotian Li 在 [C++语言程序设计](https://github.com/HITSZ-OpenAuto/COMP2014) 中提交了信息：上传2025 年 C++ 期末考试编程题回忆版 (08:21)
 
 ## 待解决的 Issues
 
-### [上传2025 年 C++ 期末考试编程题回忆版](https://github.com/HITSZ-OpenAuto/COMP2014/pull/28)
-
-- **仓库**: COMP2014
-- **创建于**: 2026-12-11 13:52:44
-- **作者**: uUUTUUu
-
-### [上传2025秋对应缓考试题](https://github.com/HITSZ-OpenAuto/AUTO3004/pull/35)
-
-- **仓库**: AUTO3004
-- **创建于**: 2026-12-11 13:44:49
-- **作者**: uUUTUUu
+暂无待解决的 Issues
 
 ## 待合并的 Pull Requests
 
-### [上传2025 年 C++ 期末考试编程题回忆版](https://github.com/HITSZ-OpenAuto/COMP2014/pull/28)
-
-- **仓库**: COMP2014
-- **创建于**: 2026-12-11 13:52:44
-- **作者**: uUUTUUu
-
-### [上传2025秋对应缓考试题](https://github.com/HITSZ-OpenAuto/AUTO3004/pull/35)
-
-- **仓库**: AUTO3004
-- **创建于**: 2026-12-11 13:44:49
-- **作者**: uUUTUUu
+暂无待合并的 Pull Requests
 
