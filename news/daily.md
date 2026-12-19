@@ -16,9 +16,17 @@ draft: false
 
 ## 待解决的 Issues
 
-暂无待解决的 Issues
+### [从HITCS上搞了点本部计网的卷子以及408计网历年真题过来](https://github.com/HITSZ-OpenAuto/COMP3003/pull/21)
+
+- **仓库**: COMP3003
+- **创建于**: 2026-12-19 21:42:02
+- **作者**: SpeechlessPanda
 
 ## 待合并的 Pull Requests
 
-暂无待合并的 Pull Requests
+### [从HITCS上搞了点本部计网的卷子以及408计网历年真题过来](https://github.com/HITSZ-OpenAuto/COMP3003/pull/21)
+
+- **仓库**: COMP3003
+- **创建于**: 2026-12-19 21:42:02
+- **作者**: SpeechlessPanda
 
