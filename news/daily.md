@@ -1,6 +1,6 @@
 ---
 title: AUTO 更新速递
-date: "2026-12-16"
+date: "2026-12-19"
 authors:
     - name: github-actions[bot]
       link: https://github.com/features/actions
@@ -12,7 +12,7 @@ draft: false
 
 ## 最近更新
 
-- baidu 在 [电路与电子技术实验I](https://github.com/HITSZ-OpenAuto/EE1021) 中提交了信息：Merge pull request #1 from just1cez/main (13:18)
+- Tribbie 在 [计算思维与实践](https://github.com/HITSZ-OpenAuto/COMP1011) 中提交了信息：feat(exams): 添加 2026 秋计算思维与实践期末考试回忆版及参考答案 (#49) (16:51)
 
 ## 待解决的 Issues
 
