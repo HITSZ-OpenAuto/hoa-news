@@ -22,17 +22,11 @@ draft: false
 
 ## 待解决的 Issues
 
-### [feat\(exams\): 添加 2026 秋自动控制实践 A 期末试题回忆版](https://github.com/HITSZ-OpenAuto/AUTO3002A/pull/57)
+### [是否需要开设单独仓库](https://github.com/HITSZ-OpenAuto/ECON3001/issues/1)
 
-- **仓库**: AUTO3002A
-- **创建于**: 2026-12-21 11:18:28
-- **作者**: fruly-ZERO
-
-### [添加 2026 年《自动控制理论 A》复习笔记](https://github.com/HITSZ-OpenAuto/AUTO3001A/pull/43)
-
-- **仓库**: AUTO3001A
-- **创建于**: 2026-12-20 19:48:16
-- **作者**: BX-valor
+- **仓库**: ECON3001
+- **创建于**: 2026-07-11 17:58:19
+- **作者**: WDGaster703
 
 ## 待合并的 Pull Requests
 
