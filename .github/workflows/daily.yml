@@ -2,6 +2,7 @@ name: "Generate Daily"
 
 permissions:
   contents: write
+  issues: read
   pull-requests: write
 
 on:

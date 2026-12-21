@@ -36,6 +36,9 @@ func Daily(orgName string, publicRepos map[string]struct{}) error {
 	prs = filterByPublicRepos(prs, publicRepos)
 	log.Printf("Filtered by public repos, issues=%d, pull requests=%d", len(issues), len(prs))
 
+	issues = filterPullRequests(issues)
+	log.Printf("Filtered pull requests from issues list, issues=%d", len(issues))
+
 	issues = filterBracketedIssues(issues)
 	log.Printf("Filtered bracketed issues, issues=%d", len(issues))
 
@@ -293,6 +296,18 @@ func parseCreatedAt(s string) (time.Time, bool) {
 		return time.Time{}, false
 	}
 	return t, true
+}
+
+// filterPullRequests 去掉 URL 指向 pull request 的条目（gh search issues 在 GITHUB_TOKEN 权限不完整时可能返回 PR）。
+func filterPullRequests(issues []github.Item) []github.Item {
+	filtered := make([]github.Item, 0, len(issues))
+	for _, issue := range issues {
+		if strings.Contains(issue.URL, "/pull/") {
+			continue
+		}
+		filtered = append(filtered, issue)
+	}
+	return filtered
 }
 
 // filterBracketedIssues 过滤掉标题完全被 【】 包裹的 issue（例如 【AUTO3000】），这类 issue 通常是自动生成的占位符。
