@@ -1,6 +1,6 @@
 ---
 title: AUTO 更新速递
-date: "2026-12-20"
+date: "2026-12-21"
 authors:
     - name: github-actions[bot]
       link: https://github.com/features/actions
@@ -20,9 +20,13 @@ draft: false
 
 - Tribbie 在 [概率论与数理统计](https://github.com/HITSZ-OpenAuto/MATH1004) 中提交了信息：feat(exams): 添加 2026 秋概率论与数理统计试题 A 回忆版及参考答案 (#46) (19:28)
 
-- Mingjia Zhou 在 [计算机网络](https://github.com/HITSZ-OpenAuto/COMP3003) 中提交了信息：补充本部计网的试卷以及408计网历年真题 (#21) (11:56)
-
 ## 待解决的 Issues
+
+### [feat\(exams\): 添加 2026 秋自动控制实践 A 期末试题回忆版](https://github.com/HITSZ-OpenAuto/AUTO3002A/pull/57)
+
+- **仓库**: AUTO3002A
+- **创建于**: 2026-12-21 11:18:28
+- **作者**: fruly-ZERO
 
 ### [添加 2026 年《自动控制理论 A》复习笔记](https://github.com/HITSZ-OpenAuto/AUTO3001A/pull/43)
 
@@ -31,6 +35,12 @@ draft: false
 - **作者**: BX-valor
 
 ## 待合并的 Pull Requests
+
+### [feat\(exams\): 添加 2026 秋自动控制实践 A 期末试题回忆版](https://github.com/HITSZ-OpenAuto/AUTO3002A/pull/57)
+
+- **仓库**: AUTO3002A
+- **创建于**: 2026-12-21 11:18:28
+- **作者**: fruly-ZERO
 
 ### [添加 2026 年《自动控制理论 A》复习笔记](https://github.com/HITSZ-OpenAuto/AUTO3001A/pull/43)
 
