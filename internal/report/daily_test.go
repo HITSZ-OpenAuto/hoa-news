@@ -556,6 +556,20 @@ func TestBuildDailyBody_DeterministicAcrossRuns(t *testing.T) {
 	}
 }
 
+func TestFilterPullRequests_RemovesPullURLs(t *testing.T) {
+	items := []github.Item{
+		{Title: "real issue", URL: "https://github.com/org/repo/issues/1"},
+		{Title: "actually a PR", URL: "https://github.com/org/repo/pull/2"},
+	}
+	filtered := filterPullRequests(items)
+	if len(filtered) != 1 {
+		t.Fatalf("filterPullRequests() len = %d, want 1", len(filtered))
+	}
+	if filtered[0].URL != items[0].URL {
+		t.Fatalf("filterPullRequests() kept wrong item: %s", filtered[0].URL)
+	}
+}
+
 func TestBuildDailyBody_SortsCommitsWithTieBreakers(t *testing.T) {
 	orgName := "test-org"
 	date := time.Date(2026, 2, 13, 10, 0, 0, 0, time.UTC)

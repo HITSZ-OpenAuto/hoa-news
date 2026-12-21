@@ -72,6 +72,8 @@ func SearchIssues(orgName string, limit int) ([]Item, error) {
 	args := []string{
 		"search", "issues",
 		"is:public",
+		"is:issue",
+		"--include-prs=false",
 		"--json", "title,url,repository,createdAt,author,labels",
 		"--state", "open",
 		"--owner", orgName,

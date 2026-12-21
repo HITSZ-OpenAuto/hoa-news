@@ -1,0 +1,31 @@
+name: CI
+
+permissions:
+  contents: read
+  issues: read
+  pull-requests: write
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+
+      - name: Setup Go
+        uses: actions/setup-go@v6
+        with:
+          go-version-file: go.mod
+          cache: true
+
+      - name: Unit tests
+        run: go test ./...
+
+      - name: Verify issue search uses GITHUB_TOKEN permissions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash scripts/verify-github-issues-search.sh
