@@ -1,6 +1,6 @@
 ---
 title: AUTO 更新速递
-date: "2026-12-21"
+date: "2026-12-22"
 authors:
     - name: github-actions[bot]
       link: https://github.com/features/actions
@@ -25,6 +25,12 @@ draft: false
 - **作者**: WDGaster703
 
 ## 待合并的 Pull Requests
+
+### [增加 何嘉勇 教师的信息及评价](https://github.com/HITSZ-OpenAuto/PE100X/pull/47)
+
+- **仓库**: PE100X
+- **创建于**: 2026-12-22 12:34:12
+- **作者**: HapPycCloud
 
 ### [补充 2025 秋季学期离散数学期末试卷（回忆版）](https://github.com/HITSZ-OpenAuto/COMP2030/pull/19)
 
