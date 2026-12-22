@@ -12,9 +12,7 @@ draft: false
 
 ## 最近更新
 
-- fruly 在 [自动控制实践 A](https://github.com/HITSZ-OpenAuto/AUTO3002A) 中提交了信息：feat(exams): 添加 2026 秋自动控制实践 A 期末试题回忆版 (#57) (20:31)
-
-- Zhixu Liu 在 [自动控制理论 A](https://github.com/HITSZ-OpenAuto/AUTO3001A) 中提交了信息：添加 2026 年《自动控制理论 A》复习笔记 (#43) (20:31)
+- HapPyc 在 [体育](https://github.com/HITSZ-OpenAuto/PE100X) 中提交了信息：增加 何嘉勇 教师的信息及评价 (#47) (22:02)
 
 ## 待解决的 Issues
 
@@ -25,12 +23,6 @@ draft: false
 - **作者**: WDGaster703
 
 ## 待合并的 Pull Requests
-
-### [增加 何嘉勇 教师的信息及评价](https://github.com/HITSZ-OpenAuto/PE100X/pull/47)
-
-- **仓库**: PE100X
-- **创建于**: 2026-12-22 12:34:12
-- **作者**: HapPycCloud
 
 ### [补充 2025 秋季学期离散数学期末试卷（回忆版）](https://github.com/HITSZ-OpenAuto/COMP2030/pull/19)
 
