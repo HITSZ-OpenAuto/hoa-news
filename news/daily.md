@@ -1,6 +1,6 @@
 ---
 title: AUTO 更新速递
-date: "2026-12-22"
+date: "2026-12-23"
 authors:
     - name: github-actions[bot]
       link: https://github.com/features/actions
@@ -11,6 +11,8 @@ draft: false
 ---
 
 ## 最近更新
+
+- Fangjing Zhou 在 [离散数学](https://github.com/HITSZ-OpenAuto/COMP2030) 中提交了信息：补充 2025 秋季学期离散数学期末试卷（回忆版） (#19) (08:15)
 
 - HapPyc 在 [体育](https://github.com/HITSZ-OpenAuto/PE100X) 中提交了信息：增加 何嘉勇 教师的信息及评价 (#47) (22:02)
 
@@ -24,9 +26,5 @@ draft: false
 
 ## 待合并的 Pull Requests
 
-### [补充 2025 秋季学期离散数学期末试卷（回忆版）](https://github.com/HITSZ-OpenAuto/COMP2030/pull/19)
-
-- **仓库**: COMP2030
-- **创建于**: 2026-12-21 15:40:56
-- **作者**: peppaoinks
+暂无待合并的 Pull Requests
 
