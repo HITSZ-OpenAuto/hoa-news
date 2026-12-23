@@ -14,8 +14,6 @@ draft: false
 
 - Fangjing Zhou 在 [离散数学](https://github.com/HITSZ-OpenAuto/COMP2030) 中提交了信息：补充 2025 秋季学期离散数学期末试卷（回忆版） (#19) (08:15)
 
-- HapPyc 在 [体育](https://github.com/HITSZ-OpenAuto/PE100X) 中提交了信息：增加 何嘉勇 教师的信息及评价 (#47) (22:02)
-
 ## 待解决的 Issues
 
 ### [是否需要开设单独仓库](https://github.com/HITSZ-OpenAuto/ECON3001/issues/1)
