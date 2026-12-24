@@ -12,7 +12,7 @@ draft: false
 
 ## 最近更新
 
-- Fangjing Zhou 在 [离散数学](https://github.com/HITSZ-OpenAuto/COMP2030) 中提交了信息：补充 2025 秋季学期离散数学期末试卷（回忆版） (#19) (08:15)
+- steinsgate227 在 [体育](https://github.com/HITSZ-OpenAuto/PE100X) 中提交了信息：增加了对体育课程棒垒球的介绍 (#48) (22:13)
 
 ## 待解决的 Issues
 
@@ -24,9 +24,9 @@ draft: false
 
 ## 待合并的 Pull Requests
 
-### [增加了对体育课程棒垒球的介绍](https://github.com/HITSZ-OpenAuto/PE100X/pull/48)
+### [更新 2026 年《自动控制理论 A》复习笔记](https://github.com/HITSZ-OpenAuto/AUTO3001A/pull/44)
 
-- **仓库**: PE100X
-- **创建于**: 2026-12-24 17:19:05
-- **作者**: steinsgate227
+- **仓库**: AUTO3001A
+- **创建于**: 2026-12-24 23:39:09
+- **作者**: BX-valor
 
