@@ -1,6 +1,6 @@
 ---
 title: AUTO 更新速递
-date: "2026-12-23"
+date: "2026-12-24"
 authors:
     - name: github-actions[bot]
       link: https://github.com/features/actions
@@ -24,5 +24,9 @@ draft: false
 
 ## 待合并的 Pull Requests
 
-暂无待合并的 Pull Requests
+### [增加了对体育课程棒垒球的介绍](https://github.com/HITSZ-OpenAuto/PE100X/pull/48)
+
+- **仓库**: PE100X
+- **创建于**: 2026-12-24 17:19:05
+- **作者**: steinsgate227
 
