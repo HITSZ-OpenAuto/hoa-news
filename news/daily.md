@@ -12,6 +12,8 @@ draft: false
 
 ## 最近更新
 
+- Lorway2333 在 [习近平新时代中国特色社会主义思想概论](https://github.com/HITSZ-OpenAuto/GEIP1017) 中提交了信息：补充了王凯璇老师的授课情况 (#26) (14:18)
+
 - Zhixu Liu 在 [自动控制理论 A](https://github.com/HITSZ-OpenAuto/AUTO3001A) 中提交了信息：更新 2026 年《自动控制理论 A》复习笔记 (08:15)
 
 - steinsgate227 在 [体育](https://github.com/HITSZ-OpenAuto/PE100X) 中提交了信息：增加了对体育课程棒垒球的介绍 (#48) (22:13)
