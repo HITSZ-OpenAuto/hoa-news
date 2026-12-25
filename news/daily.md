@@ -16,8 +16,6 @@ draft: false
 
 - Zhixu Liu 在 [自动控制理论 A](https://github.com/HITSZ-OpenAuto/AUTO3001A) 中提交了信息：更新 2026 年《自动控制理论 A》复习笔记 (08:15)
 
-- steinsgate227 在 [体育](https://github.com/HITSZ-OpenAuto/PE100X) 中提交了信息：增加了对体育课程棒垒球的介绍 (#48) (22:13)
-
 ## 待解决的 Issues
 
 ### [是否需要开设单独仓库](https://github.com/HITSZ-OpenAuto/ECON3001/issues/1)
