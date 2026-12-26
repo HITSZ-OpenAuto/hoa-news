@@ -1,6 +1,6 @@
 ---
 title: AUTO 更新速递
-date: "2026-12-25"
+date: "2026-12-26"
 authors:
     - name: github-actions[bot]
       link: https://github.com/features/actions
@@ -13,8 +13,6 @@ draft: false
 ## 最近更新
 
 - Lorway2333 在 [习近平新时代中国特色社会主义思想概论](https://github.com/HITSZ-OpenAuto/GEIP1017) 中提交了信息：补充了王凯璇老师的授课情况 (#26) (14:18)
-
-- Zhixu Liu 在 [自动控制理论 A](https://github.com/HITSZ-OpenAuto/AUTO3001A) 中提交了信息：更新 2026 年《自动控制理论 A》复习笔记 (08:15)
 
 ## 待解决的 Issues
 
