@@ -1,6 +1,6 @@
 ---
 title: AUTO 更新速递
-date: "2026-12-26"
+date: "2026-12-28"
 authors:
     - name: github-actions[bot]
       link: https://github.com/features/actions
@@ -12,7 +12,7 @@ draft: false
 
 ## 最近更新
 
-- Lorway2333 在 [习近平新时代中国特色社会主义思想概论](https://github.com/HITSZ-OpenAuto/GEIP1017) 中提交了信息：补充了王凯璇老师的授课情况 (#26) (14:18)
+- kako_ 在 [写作与沟通](https://github.com/HITSZ-OpenAuto/WRIT0001) 中提交了信息：Update readme.toml with course details (#26) (14:46)
 
 ## 待解决的 Issues
 
@@ -24,5 +24,9 @@ draft: false
 
 ## 待合并的 Pull Requests
 
-暂无待合并的 Pull Requests
+### [补充26秋大数据课程信息](https://github.com/HITSZ-OpenAuto/COMP3009/pull/17)
+
+- **仓库**: COMP3009
+- **创建于**: 2026-12-28 15:47:25
+- **作者**: SpeechlessPanda
 
