@@ -1,6 +1,6 @@
 ---
 title: AUTO 更新速递
-date: "2026-12-28"
+date: "2026-12-29"
 authors:
     - name: github-actions[bot]
       link: https://github.com/features/actions
@@ -11,6 +11,8 @@ draft: false
 ---
 
 ## 最近更新
+
+- Mingjia Zhou 在 [大数据导论](https://github.com/HITSZ-OpenAuto/COMP3009) 中提交了信息：补充26秋大数据课程信息 (#17) (08:15)
 
 - kako_ 在 [写作与沟通](https://github.com/HITSZ-OpenAuto/WRIT0001) 中提交了信息：Update readme.toml with course details (#26) (14:46)
 
@@ -24,9 +26,5 @@ draft: false
 
 ## 待合并的 Pull Requests
 
-### [补充26秋大数据课程信息](https://github.com/HITSZ-OpenAuto/COMP3009/pull/17)
-
-- **仓库**: COMP3009
-- **创建于**: 2026-12-28 15:47:25
-- **作者**: SpeechlessPanda
+暂无待合并的 Pull Requests
 
